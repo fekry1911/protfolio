@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="/index.css" />
+    <script
+      src="https://kit.fontawesome.com/9d05443cc4.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="header__title">Welcome to My Portfolio</h1>
+      <div
+        style="
+          gap: 20px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          color: #ffffff;
+        "
+      >
+        <a href="#home" class="header__link">About Me</a>
+        <a href="#nav_projects" class="header__link">Projects</a>
+        <a href="#nav_skills" class="header__link">skills</a>
+        <a href="#nav_contact" class="header__link">contact</a>
+      </div>
+    </header>
+    <main class="first_main" id="home">
+      <section
+        class="first_main__section first_main__section--position first_main__section--left-animation"
+        style="position: relative"
+      >
+        <h1 class="first_main__section__title--font50">
+          i'm Abdulrahman Fekry
+        </h1>
+        <br />
+        <p class="first_main__section__title--font35">Flutter Developer</p>
+      </section>
+      <section
+        class="first_main__section--position first_main__section--right-animation"
+      >
+        <p>
+          <a href="https://flutter.dev/" target="_blank"
+            ><img
+              class="first_main__img"
+              src="/download.webp"
+              alt="go to flutter dev"
+          /></a>
+        </p>
+      </section>
+
+      <div id="nav_projects"></div>
+    </main>
+    <main id="projects" class="projects visible">
+      <h2 class="projects__title--font40px">My Projects</h2>
+      <section class="projects__section">
+        <div class="projects__section__div">
+          <img
+            class="projects__section__div__img"
+            src="/img.png"
+            alt="Project 1"
+          />
+          <br />
+          <h3 class="projects__section__div__title">DocWay</h3>
+          <br />
+          <p class="projects__section__div__p">
+            A medical mobile application that allows users to browse doctors,
+            view specializations, and book appointments with ease.
+          </p>
+          <button
+            onclick="window.open('https://github.com/fekry1911/docway', '_blank')"
+            class="projects__section__div__git-button"
+          >
+            View on GitHub
+          </button>
+        </div>
+        <div class="projects__section__div">
+          <img
+            class="projects__section__div__img"
+            src="/image1.png"
+            alt="Project 1"
+          />
+          <br />
+          <h3 class="projects__section__div__title">PhysioMatch</h3>
+          <br />
+          <p class="projects__section__div__p">
+            A Flutter App to Support Fresh Physical Therapy GraduatesBreaking
+            into the field of physical therapy after graduation can be
+            challenging — especially when it comes to proving your skills and
+            finding the right opportunity.
+          </p>
+          <button
+            onclick="window.open('https://github.com/fekry1911/Physio_Match', '_blank')"
+            class="projects__section__div__git-button"
+          >
+            View on GitHub
+          </button>
+        </div>
+        <div class="projects__section__div">
+          <img
+            class="projects__section__div__img"
+            src="/news.jpeg"
+            alt="Project 1"
+          />
+          <br />
+          <h3 class="projects__section__div__title">ShopSphere App</h3>
+          <br />
+          <p class="projects__section__div__p">
+            E-commerce app with cart, favorites, auth, and payment.
+          </p>
+          <button
+            onclick="window.open('https://github.com/fekry1911/shopsphere-', '_blank')"
+            class="projects__section__div__git-button"
+          >
+            View on GitHub
+          </button>
+        </div>
+        <div class="projects__section__div">
+          <img
+            class="projects__section__div__img"
+            src="/weather.jpg"
+            alt="Project 1"
+          />
+          <br />
+          <h3 class="projects__section__div__title">Weather App</h3>
+          <br />
+          <p class="projects__section__div__p">
+            Weather forecast app using OpenWeather API.
+          </p>
+          <button
+            onclick="window.open('https://github.com/fekry1911/weatherApp', '_blank')"
+            class="projects__section__div__git-button"
+          >
+            View on GitHub
+          </button>
+        </div>
+      </section>
+    </main>
+    <div id="nav_skills"></div>
+    <main id="skills" class="skills visible">
+      <h2
+        style="font-size: 40px; color: white; text-align: start; padding: 20px"
+      >
+        skills
+      </h2>
+      <section class="skills__section">
+        <div class="skills__section__div">
+          <p>Flutter</p>
+        </div>
+        <div class="skills__section__div">
+          <p>Dart</p>
+        </div>
+        <div class="skills__section__div">
+          <p>Firebase</p>
+        </div>
+        <div class="skills__section__div">
+          <p>Git</p>
+        </div>
+        <div class="skills__section__div">
+          <p>RESTful APIs</p>
+        </div>
+        <div class="skills__section__div">
+          <p>Responsive Design</p>
+        </div>
+        <div class="skills__section__div">
+          <p>State Management</p>
+        </div>
+        <div class="skills__section__div">
+          <p>Solid Principles</p>
+        </div>
+        <div class="skills__section__div">
+          <p>Dependency Injection</p>
+        </div>
+      </section>
+    </main>
+    <div id="nav_contact"></div>
+    <main id="contact" class="contact visible">
+      <h2 class="contact__title">Contact Me</h2>
+      <section class="contact__section">
+        <p class="contact__section__p">
+          <i class="fa-solid fa-envelope fa-xl"></i>
+          <a
+            class="contact__section__p__a"
+            href="mailto:abdofekryasda@gmail.com"
+            target="_blank"
+            >: abdofekryasda@gmail.com</a
+          >
+        </p>
+        <p class="contact__section__p">
+          <i class="fa-solid fa-phone"></i> : +20 1044577394
+        </p>
+        <p class="contact__section__p">
+          <i class="fa-brands fa-linkedin"></i> :
+          <a
+            class="contact__section__p__a"
+            href="https://www.linkedin.com/in/abdulrahman-fekry-a641531a1/"
+            target="_blank"
+            >Linked In</a
+          >
+        </p>
+        <p class="contact__section__p">
+          <i class="fa-brands fa-github"></i> :
+          <a
+            class="contact__section__p__a"
+            href="https://github.com/fekry1911"
+            target="_blank"
+            >GitHub</a
+          >
+        </p>
+        <p class="contact__section__p contact__section__p--grey--center">
+          Let's get in touch. Send me a message:
+        </p>
+        <div class="contact__section__form">
+          <input
+            class="contact__section__input"
+            type="text"
+            placeholder="Your Name"
+          />
+          <input
+            class="contact__section__input"
+            type="email"
+            placeholder="Your Email"
+          />
+          <textarea
+            class="contact__section__text-area"
+            placeholder="Your Message"
+          ></textarea>
+          <div style="clear: both"></div>
+          <button class="contact__section__button" type="submit">
+            Send Message
+          </button>
+        </div>
+      </section>
+    </main>
+    <script>
+      window.addEventListener("scroll", function () {
+        const element = document.getElementById("projects");
+        const elementPosition = element.getBoundingClientRect().top;
+        const screenHeight = window.innerHeight;
+
+        if (elementPosition < screenHeight - 130) {
+          element.classList.remove("visible");
+          element.classList.add("projects__animation--fadeIn");
+        }
+      });
+      window.addEventListener("scroll", function () {
+        const element = document.getElementById("skills");
+        const elementPosition = element.getBoundingClientRect().top;
+        const screenHeight = window.innerHeight;
+
+        if (elementPosition < screenHeight - 130) {
+          element.classList.remove("visible");
+          element.classList.add("skills__animation--fadeIn");
+        }
+      });
+      window.addEventListener("scroll", function () {
+        const element = document.getElementById("contact");
+        const elementPosition = element.getBoundingClientRect().top;
+        const screenHeight = window.innerHeight;
+
+        if (elementPosition < screenHeight - 130) {
+          element.classList.remove("visible");
+          element.classList.add("contact__animation--fadeIn");
+        }
+      });
+    </script>
+  </body>
+</html>
